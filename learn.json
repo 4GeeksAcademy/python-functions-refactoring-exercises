@@ -1,0 +1,35 @@
+{
+  "language": "python3",
+  "slug": "python-functions-refactoring-exercises",
+  "title": {
+    "us": "Python Functions and Refactoring",
+    "es": "Funciones y refactorización en Python"
+  },
+  "description": {
+    "us": "20 auto-graded Python exercises to write reusable functions, fix scope errors, refactor duplicated code and organize functions in modules.",
+    "es": "20 ejercicios autocorregidos de Python para escribir funciones reutilizables, corregir errores de ámbito, refactorizar código duplicado y organizar funciones en módulos."
+  },
+  "repository": "https://github.com/4GeeksAcademy/python-functions-refactoring-exercises",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/python-functions-refactoring-exercises/main/preview.png",
+  "difficulty": "EASY",
+  "duration": 6,
+  "projectType": "exercise",
+  "grading": "isolated",
+  "localhostOnly": false,
+  "gitpod": true,
+  "technologies": [
+    "python"
+  ],
+  "bugsLink": "https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/issues/new",
+  "delivery": {
+    "instructions": "",
+    "formats": [
+      "url"
+    ],
+    "regex": ""
+  },
+  "editor": {
+    "agent": "vscode",
+    "version": "5.0"
+  }
+}
